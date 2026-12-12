@@ -1,0 +1,19 @@
+- short: Inverse receding‑horizon control
+  title: Characterizing Identifiability and Generalization for Inverse Receding-Horizon Linear-Quadratic Regulator Problems
+  authors: Zhiyuan Jin, Jingqi Li, and David Fridovich-Keil
+  venue: ACC 2027
+  arxiv: "2609.14053"
+  art: horizon.jpg
+  alt: "Conceptual illustration of a robot head revealing an objective surface."
+  question: When do a controller’s first actions reveal its objective? Can that objective predict what the controller will do in states we haven’t observed?
+  month: September
+- short: Atlas-DeePC
+  title: "Atlas-DeePC: Learning Behavioral Atlases for Predictive Control"
+  authors: Dian Jin, Zhiyuan Jin, and Jeremy Coulson
+  venue: L4DC 2027
+  arxiv: "2611.18266"
+  project: https://dianjin-frederick.github.io/Atlas-DeePC/
+  art: atlas.png
+  alt: "Local tangent patches covering a curved surface of trajectories."
+  question: Can a controller learn from a large collection of trajectories while using only a small, locally relevant subset of that information at each step?
+  month: November
